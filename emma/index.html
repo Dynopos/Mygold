@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MySmartGold — Tabungan Emas Bersama Emma Aziz</title>
+<meta name="description" content="Mulakan tabungan emas 999.9 & 916 secara dalam talian bersama MySmartGold. Pendaftaran percuma, pakej dari RM50. Hubungi wakil anda di WhatsApp.">
+<meta property="og:title" content="MySmartGold — Tabungan Emas Bersama Emma Aziz">
+<meta property="og:description" content="Platform emas moden 100% dalam talian. Pendaftaran percuma, pakej dari RM50 hingga RM5,000.">
+<meta property="og:type" content="website">
+<link rel="preload" as="image" href="../assets/hero-logo.jpg">
+<meta name="theme-color" content="#3b0f6b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#3b0f6b; --navy-2:#5b21a6; --ink:#221a2e; --muted:#625a70;
+    --bg:#f8f4fd; --card:#fff; --line:#e6dbf3; --gold:#c9a227; --gold-soft:#fbf3d9;
+    --wa:#1fa855; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Open Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  h1,h2,h3{font-family:Lexend,system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0 0 .5em}
+  h1{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+  h2{font-size:clamp(1.5rem,4.2vw,2.2rem);font-weight:700;text-transform:uppercase}
+  h3{font-size:1.1rem;font-weight:700}
+  p{margin:0 0 1em}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+  section{padding:64px 0;scroll-margin-top:60px}
+  .eyebrow{font-family:Lexend,sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.8em;display:block}
+  .lead{font-size:1.1rem;color:var(--muted);max-width:640px}
+
+  /* buttons */
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s,box-shadow .15s;min-height:48px}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(59,15,107,.18)}
+  .btn-primary{background:var(--gold);color:#1b1400}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-ghost{border:2px solid currentColor;color:var(--navy)}
+  .btn svg{width:20px;height:20px;flex:none}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .brand{font-family:Lexend,sans-serif;font-weight:700;letter-spacing:.08em;color:var(--navy);text-decoration:none;font-size:1rem}
+  header .btn{padding:9px 16px;min-height:40px;font-size:.9rem}
+
+  /* hero */
+  .hero{position:relative;isolation:isolate;overflow:hidden;background:#000;color:#efe6fa;padding:72px 0 56px}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url("../assets/hero-logo.jpg") center 30%/auto 115% no-repeat;opacity:.5}
+  .hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+  .hero .eyebrow{color:var(--gold);text-shadow:0 1px 3px #000}
+  .hero .lead{color:#f3ecfb;text-shadow:0 1px 3px #000,0 0 14px rgba(0,0,0,.9)}
+  .hero .lead strong{color:#fff}
+  .hero .btn-ghost{color:#fff}
+  .hero-grid{display:block;max-width:820px;text-align:center}
+  .hero .chev,.hero .btns{justify-content:center}
+  .hero .lead{margin-left:auto;margin-right:auto}
+  .hero h1{text-shadow:0 2px 24px rgba(0,0,0,.85)}
+  .hero h1{font-size:clamp(1.9rem,5vw,3rem)}
+  .rep-wide{display:grid;grid-template-columns:auto 1fr auto;gap:4px 24px;align-items:center;text-align:left;max-width:820px;margin:40px auto 0}
+  .rep-wide .avatar{width:110px;height:110px;margin:0}
+  .rep-wide .role{margin:2px 0 0}
+  .rep-wide .btn{width:auto;margin:0;white-space:nowrap}
+  .rep-wide small{grid-column:3;margin-top:0;text-align:center}
+  .rep-wide .rep-info{min-width:0;text-align:left;grid-row:1/3}
+  .rep-wide .avatar{grid-row:1/3}
+  .rep-wide .btn{align-self:end}
+  .rep-wide small{align-self:start}
+  .hero .chev{display:flex;gap:6px;margin-bottom:18px}
+  .hero .chev i{width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent;border-left:16px solid #fff}
+  .hero .chev i:nth-child(2){border-left-color:var(--gold)}
+  .hero .lead{max-width:500px}
+  .rep{background:var(--card);border-radius:22px;padding:28px 24px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+  .avatar{width:150px;height:150px;object-position:center 20%;border-radius:50%;object-fit:cover;display:grid;place-items:center;margin:0 auto 14px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;font-family:Lexend,sans-serif;font-size:3rem;font-weight:700;border:4px solid var(--gold)}
+  .rep .name{font-family:Lexend,sans-serif;font-weight:700;font-size:1.35rem;color:var(--navy);margin:0}
+  .rep .role{color:var(--muted);font-size:.95rem;margin:2px 0 18px}
+  .rep .btn{width:100%;margin-top:10px}
+  .rep small{display:block;margin-top:12px;color:var(--muted);font-size:.8rem;word-break:break-all}
+
+  /* cards & grids */
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .card p:last-child{margin-bottom:0}
+  .num{font-family:Lexend,sans-serif;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--navy);color:#fff;font-weight:600;margin-bottom:12px}
+  .offer{display:flex;gap:14px;align-items:center;padding:16px 18px}
+  .offer .num{margin:0;flex:none}
+  .offer span{font-weight:600}
+  .alt{background:#fff}
+
+  .stat{font-family:Lexend,sans-serif;font-size:2.4rem;font-weight:800;color:var(--navy);line-height:1}
+  .stat small{font-size:1rem;color:var(--muted);font-weight:600}
+  .tag{display:inline-block;background:var(--gold-soft);color:#7a5d00;font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.05em}
+
+  ul.clean{list-style:none;padding:0;margin:0}
+  ul.clean li{padding:9px 0;border-bottom:1px dashed var(--line)}
+  ul.clean li:last-child{border-bottom:0}
+
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+  th{background:var(--navy);color:#fff;font-family:Lexend,sans-serif;font-weight:600}
+  th:first-child{border-top-left-radius:10px} th:last-child{border-top-right-radius:10px}
+  td:last-child{font-weight:700;color:var(--navy);text-align:right}
+  th:last-child{text-align:right}
+
+  .poster{margin:28px auto 0;max-width:560px}
+  .poster img{display:block;width:100%;height:auto;border-radius:var(--radius);box-shadow:0 14px 34px rgba(59,15,107,.18)}
+  .gallery{display:grid;gap:14px;margin-top:20px}
+  .g-poster{grid-template-columns:repeat(4,1fr)}
+  .g-kad{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+  .g-item{margin:0;display:flex;flex-direction:column}
+  .g-item .buy{margin-top:auto}
+  .g-item a[data-zoom]{display:block;border-radius:12px;overflow:hidden;box-shadow:0 8px 22px rgba(59,15,107,.14);background:#3b0f6b}
+  .g-item img{display:block;width:100%;height:auto;transition:transform .3s}
+  .g-item a[data-zoom]:hover img{transform:scale(1.03)}
+  .buy{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:8px 12px;border-radius:999px;background:var(--gold);color:#1b1400;font-weight:700;font-size:.92rem;text-decoration:none;transition:transform .15s,box-shadow .15s}
+  .buy:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(59,15,107,.18)}
+  .g-item figcaption{font-size:.88rem;font-weight:600;color:var(--navy);text-align:center;margin-top:8px;min-height:2.6em;display:flex;align-items:center;justify-content:center}
+  .edisi{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:center;margin-top:36px}
+  .edisi img{display:block;width:100%;height:auto;border-radius:12px}
+  .assayer{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start;margin-top:28px}
+  .person{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;margin-bottom:18px}
+  .person img{width:150px;height:165px;object-fit:cover;object-position:center top;border-radius:14px;border:3px solid var(--gold)}
+  details{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+  summary{cursor:pointer;font-weight:700;color:var(--navy);min-height:32px}
+  .lightbox{border:0;padding:0;background:transparent;max-width:min(94vw,900px);max-height:94vh}
+  .lightbox::backdrop{background:rgba(20,5,35,.88)}
+  .lightbox img{display:block;max-width:100%;max-height:88vh;width:auto;height:auto;border-radius:10px;margin:0 auto}
+  .lightbox button{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.5rem;cursor:pointer}
+  @media (max-width:820px){.assayer{grid-template-columns:1fr}.assayer .card{order:-1}.person{grid-template-columns:110px 1fr}.person img{width:110px;height:121px}.g-poster{grid-template-columns:repeat(2,1fr)}.g-kad{grid-template-columns:repeat(2,1fr)}.edisi{grid-template-columns:1fr}.edisi img{max-width:320px;margin:0 auto}}
+  .founder-sec{background:linear-gradient(135deg,#1e0636,var(--navy) 55%,var(--navy-2));color:#efe6fa}
+  .founder-sec h2{color:#fff;margin-bottom:.15em}
+  .founder-sec .eyebrow{color:var(--gold)}
+  .founder{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:center}
+  .founder-photo{margin:0}
+  .founder-photo img{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .founder-role{color:var(--gold);font-weight:700;font-size:1.05rem;margin-bottom:1.1em}
+  .founder blockquote{margin:22px 0 0;padding:18px 20px;border-left:4px solid var(--gold);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0}
+  .founder blockquote p{font-style:italic;font-size:1.08rem;color:#fff;margin:0 0 8px}
+  .founder cite{font-style:normal;font-weight:700;color:var(--gold)}
+  @media (max-width:820px){.founder{grid-template-columns:1fr;gap:24px}.founder-photo{max-width:340px;margin:0 auto}}
+  .pay-list{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:6px}
+  .pay-list li{font-family:Lexend,sans-serif;font-weight:700;font-style:italic;color:#a8800f}
+  .pay-list li::before{content:"* "}
+  .note{background:var(--gold-soft);border-left:4px solid var(--gold);padding:14px 16px;border-radius:8px;font-size:.92rem;color:#4d3d00;margin-top:20px}
+  .steps{counter-reset:s}
+  .steps .card{position:relative;padding-top:52px}
+  .steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:18px;left:24px;font-family:Lexend,sans-serif;font-weight:800;color:var(--gold);font-size:1.6rem}
+
+  .quiz{max-width:720px;margin:28px auto 0;padding:28px}
+  .quiz-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.85rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .quiz-bar{height:6px;background:var(--line);border-radius:99px;margin:10px 0 20px;overflow:hidden}
+  .quiz-bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+  .quiz h3{font-size:1.2rem;margin-bottom:16px}
+  .quiz-opts{display:grid;gap:10px}
+  .quiz-opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:12px 16px;border:2px solid var(--line);border-radius:12px;background:#fff;font:600 1rem "Open Sans",sans-serif;color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+  .quiz-opt:hover:not(:disabled){border-color:var(--navy)}
+  .quiz-opt b{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bg);color:var(--navy);font-family:Lexend,sans-serif}
+  .quiz-opt:disabled{cursor:default}
+  .quiz-opt.ok{border-color:#1f9d55;background:#e9f8ef}
+  .quiz-opt.ok b{background:#1f9d55;color:#fff}
+  .quiz-opt.bad{border-color:#d64545;background:#fdeeee}
+  .quiz-opt.bad b{background:#d64545;color:#fff}
+  .quiz-fb{margin:16px 0 0;padding:14px 16px;border-radius:10px;font-size:.95rem}
+  .quiz-fb.ok{background:#e9f8ef;color:#13643a}
+  .quiz-fb.bad{background:#fdeeee;color:#8a2424}
+  .quiz-nav{display:flex;justify-content:flex-end;margin-top:18px}
+  .quiz-nav .btn{border:0;cursor:pointer;font-family:inherit}
+  .quiz-end{text-align:center}
+  .quiz-score{font-family:Lexend,sans-serif;font-size:3rem;font-weight:800;color:var(--navy);line-height:1;margin:8px 0}
+  .quiz-end .btns{justify-content:center}
+  .quiz-review{text-align:left;margin-top:24px;font-size:.92rem}
+  .quiz-review li{margin-bottom:8px}
+  .faq{max-width:820px;margin-top:24px;display:grid;gap:12px}
+  .faq-item{margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  .faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;font-family:Lexend,sans-serif;font-size:1.02rem;min-height:56px}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold-soft);color:#7a5d00;font-size:1.3rem;font-weight:700;transition:transform .2s}
+  .faq-item[open] summary::after{content:"\2212"}
+  .faq-item[open]{border-color:var(--gold)}
+  .faq-item p{margin:0;padding:0 20px 18px;color:var(--ink)}
+  .faq-more{margin-top:20px;font-weight:600}
+  .faq-more a{color:var(--wa);font-weight:700}
+  .cta{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;text-align:center}
+  .cta h2{color:#fff}
+  .cta .lead{color:#e1d4f2;margin:0 auto}
+  .cta .btns{justify-content:center}
+  .cta .btn-ghost{color:#fff}
+
+  footer{background:#1e0636;color:#bfaed6;font-size:.85rem;padding:28px 0 96px;text-align:center}
+  footer p{margin:.3em 0}
+
+  .fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+  .fab svg{width:30px;height:30px;fill:#fff}
+  .audio-btn{position:fixed;left:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 8px;border:0;border-radius:999px;background:var(--navy);color:#fff;font:600 .9rem "Open Sans",sans-serif;box-shadow:0 10px 24px rgba(0,0,0,.25);cursor:pointer}
+  .audio-btn .ic{width:36px;height:36px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+  .audio-btn svg{width:18px;height:18px;fill:#1b1400}
+  .audio-btn .i-pause{display:none}
+  .audio-btn.playing .i-play{display:none}
+  .audio-btn.playing .i-pause{display:block}
+  .audio-btn:not(.playing) .ic{animation:pulse 1.6s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,162,39,.7)}100%{box-shadow:0 0 0 14px rgba(201,162,39,0)}}
+  @media (prefers-reduced-motion:reduce){.audio-btn .ic{animation:none!important}}
+
+  @media (max-width:820px){
+    .hero{padding-top:48px}
+    .hero::before{background-size:auto 70%;background-position:center 8%}
+    .hero-copy{text-align:center}
+    .hero .chev,.hero .btns{justify-content:center}
+    .hero .lead{margin-left:auto;margin-right:auto}
+    .rep-wide{display:block;text-align:center;margin-top:32px}
+    .rep-wide .avatar{width:130px;height:130px;margin:0 auto 14px}
+    .rep-wide .role{margin:2px 0 18px}
+    .rep-wide .btn{width:100%;white-space:normal}
+    .rep-wide small{text-align:center;margin-top:12px}
+    .rep-wide .rep-info{text-align:center}
+    .hero-grid,.g2,.g3{grid-template-columns:1fr}
+    section{padding:48px 0}
+    header .btn span{display:none}
+  }
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 80% 55% at 50% 105%,rgba(124,58,237,.45),transparent 70%)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapakah modal permulaan untuk membuka akaun simpanan emas?", "acceptedAnswer": {"@type": "Answer", "text": "Anda boleh mula membuka akaun simpanan emas dengan modal permulaan serendah RM50 sahaja."}}, {"@type": "Question", "name": "Adakah terdapat yuran tahunan atau caj pembaharuan keahlian?", "acceptedAnswer": {"@type": "Answer", "text": "Tiada. Keahlian adalah seumur hidup, tanpa yuran pendaftaran tahunan atau syarat memperbaharui akaun secara berkala."}}, {"@type": "Question", "name": "Bagaimana program affiliate beroperasi dan berapakah kadar komisennya?", "acceptedAnswer": {"@type": "Answer", "text": "Program affiliate menawarkan struktur ganjaran sehingga 10 peringkat (level). Untuk tajaan terus di Level 1, anda menerima komisen 10% daripada jumlah simpanan ahli yang anda taja. Contohnya, simpanan RM100 memberi komisen RM10."}}, {"@type": "Question", "name": "Berapakah caj servis dan caj perbankan yang dikenakan?", "acceptedAnswer": {"@type": "Answer", "text": "Caj servis ialah 15% daripada setiap simpanan, untuk pengendalian dan penyelenggaraan sistem. Bagi caj perbankan, syarikat menanggung 5% daripada keseluruhan 8%, jadi caj bersih yang dikenakan hanya 3%."}}, {"@type": "Question", "name": "Apakah had minimum dan maksimum pengeluaran bonus?", "acceptedAnswer": {"@type": "Answer", "text": "Bonus komisen boleh dikeluarkan serendah RM10 hingga maksimum RM1,000 sehari, pada hari bekerja."}}, {"@type": "Question", "name": "Apakah falsafah simpanan yang ditekankan?", "acceptedAnswer": {"@type": "Answer", "text": "Strategi simpanan konsep “kura-kura” (slow, steady & safe): perlahan tetapi konsisten, selamat dan berisiko rendah untuk kestabilan kewangan jangka panjang."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">MYSMARTGOLD</a>
+    <a class="btn btn-wa" data-wa href="https://wa.me/60?text=Salam%20Emma%20Aziz%2C%20saya%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20tabungan%20emas%20MySmartGold.">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="chev" aria-hidden="true"><i></i><i></i><i></i></div>
+        <span class="eyebrow">MySmartGold · Platform emas 100% dalam talian</span>
+        <h1>Tabungan emas.<br>Kembangkan rangkaian.<br>Nikmati pendapatan berterusan.</h1>
+        <p class="lead">Bina simpanan emas 999.9 &amp; 916 secara digital, ikut kemampuan anda. Pendaftaran <strong>PERCUMA</strong>, pakej bermula serendah <strong>RM50</strong>.</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#" target="_blank" rel="noopener">Daftar Percuma Sekarang</a>
+          <a class="btn btn-ghost" href="#pengenalan">Ketahui Lebih Lanjut</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <aside class="rep rep-wide">
+        <div class="avatar" role="img" aria-label="Emma Aziz">EA</div>
+        <div class="rep-info">
+          <p class="name">Emma Aziz</p>
+          <p class="role">Chief Master Dealer MySmartGold</p>
+        </div>
+        <a class="btn btn-primary" href="#" target="_blank" rel="noopener">Daftar Melalui Link Saya</a>
+        <small>link pendaftaran</small>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PENGENALAN -->
+  <section id="pengenalan" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Pengenalan</span>
+      <h2>Apa itu MySmartGold?</h2>
+      <p class="lead">MySmartGold ialah platform emas moden yang memudahkan anda membina tabungan emas secara digital, dengan akses yang mudah dan fleksibel melalui laman web.</p>
+      <div class="grid g2" style="margin-top:28px">
+        <div class="card"><h3>Ikut kemampuan anda</h3><p>Bina simpanan emas mengikut kemampuan dan perancangan anda.</p></div>
+        <div class="card"><h3>Urus bila-bila masa</h3><p>Urus akaun dan transaksi dengan mudah, bila-bila masa melalui platform digital.</p></div>
+        <div class="card"><h3>Emas 999.9 &amp; 916</h3><p>Fokus kepada produk emas 999.9 &amp; 916 yang boleh ditebus mengikut terma dan pilihan yang disediakan.</p></div>
+        <div class="card"><h3>Berlesen</h3><p>Beroperasi menggunakan Lesen Perniagaan: <strong>TR0256528-D</strong>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENGASAS -->
+  <section id="pengasas" class="founder-sec">
+    <div class="wrap founder">
+      <figure class="founder-photo">
+        <img src="../assets/boss-zamm.jpg" width="600" height="800" loading="lazy" alt="Boss Zamm, Pengasas dan Pengarah Eksekutif MySmartGold">
+      </figure>
+      <div>
+        <span class="eyebrow">Pengasas &amp; tokoh perintis</span>
+        <h2>Boss Zamm</h2>
+        <p class="founder-role">Pengasas &amp; Pengarah Eksekutif MySmartGold</p>
+        <p>Dialah pencetus sistem simpanan emas RM50. Dari satu impian kecil, kini sudah lahir ratusan usahawan emas aktif seluruh Malaysia.</p>
+        <blockquote>
+          <p>&ldquo;Saya mulakan dengan satu impian &ndash; ubah kehidupan orang ramai melalui simpanan emas &amp; platform yang berstruktur. Hari ini, impian itu sedang menjadi realiti.&rdquo;</p>
+          <cite>&mdash; Boss Zamm</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- APA YANG DITAWARKAN -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Kelebihan</span>
+      <h2>Apa yang ditawarkan?</h2>
+      <div class="grid g3" style="margin-top:24px">
+        <div class="card offer"><b class="num">01</b><span>Tabungan &amp; Pembelian Emas</span></div>
+        <div class="card offer"><b class="num">02</b><span>Akses 100% Dalam Talian</span></div>
+        <div class="card offer"><b class="num">03</b><span>Pilihan Emas Fizikal</span></div>
+        <div class="card offer"><b class="num">04</b><span>Platform Berdaftar</span></div>
+        <div class="card offer"><b class="num">05</b><span>Mudah, Sistematik &amp; Telus</span></div>
+        <div class="card offer"><b class="num">06</b><span>Simpan Emas. Bina Aset. Jana Peluang.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Produk</span>
+      <h2>Produk emas MySmartGold</h2>
+      <p class="lead">Pilihan emas 999.9 &amp; 916 untuk pelbagai keperluan.</p>
+      <div class="grid g2" style="margin-top:24px">
+        <div class="card">
+          <span class="tag">Simpanan &amp; Koleksi</span>
+          <h3>Emas 999.9</h3>
+          <ul class="clean">
+            <li><strong>Goldbar</strong> — Jongkong emas 999.9</li>
+            <li><strong>Dinar</strong> — Dinar emas 999.9</li>
+            <li><strong>Gold Coin</strong> — Syiling emas 999.9</li>
+            <li><strong>MiniGold</strong> — Pilihan emas dalam saiz lebih kecil 999.9</li>
+            <li><strong>Gold Edition</strong> — Koleksi emas pilihan 999.9</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag">Perhiasan &amp; Pemilikan</span>
+          <h3>Emas 916</h3>
+          <ul class="clean">
+            <li><strong>Cincin 916</strong></li>
+            <li><strong>Rantai Tangan 916</strong></li>
+            <li><strong>Loket 916</strong></li>
+            <li><strong>Rantai Leher 916</strong></li>
+          </ul>
+        </div>
+      </div>
+      <figure class="poster">
+        <img src="../assets/poster-produk.jpg" width="766" height="1080" loading="lazy" alt="Poster produk MySmartGold: MiniGold, Gold Edition, Gold Coin, Gold Bar 0.5 gram hingga 1000 gram, 1/2 Dinar dan 1 Dinar. Emas 999.9 Goldbar &amp; Goldcoin, 916 Jewellery.">
+      </figure>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri">
+    <div class="wrap">
+      <span class="eyebrow">Galeri produk</span>
+      <h2>Emas 999.9 &amp; 916</h2>
+      <p class="lead">Setiap produk didatangkan dalam kad dengan nombor siri dan sijil ketulenan (Certificate of Authenticity). Tekan gambar untuk lihat lebih besar.</p>
+      <div class="gallery g-poster">
+        <figure class="g-item"><a href="../assets/galeri/goldbar-1g-poster.jpg" data-zoom><img src="../assets/galeri/goldbar-1g-poster.jpg" width="720" height="1080" loading="lazy" alt="Goldbar 1gm · 999.9"></a><figcaption>Goldbar 1gm · 999.9</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-05g-poster.jpg" data-zoom><img src="../assets/galeri/goldbar-05g-poster.jpg" width="720" height="1080" loading="lazy" alt="Goldbar 0.5gm · 999.9"></a><figcaption>Goldbar 0.5gm · 999.9</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldcoin-025g-poster.jpg" data-zoom><img src="../assets/galeri/goldcoin-025g-poster.jpg" width="720" height="1080" loading="lazy" alt="Goldcoin 0.25gm · 999.9"></a><figcaption>Goldcoin 0.25gm · 999.9</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldcoin-01g-poster.jpg" data-zoom><img src="../assets/galeri/goldcoin-01g-poster.jpg" width="720" height="1080" loading="lazy" alt="Goldcoin 0.1gm · 999.9"></a><figcaption>Goldcoin 0.1gm · 999.9</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+      </div>
+      <h3 style="margin-top:36px">Goldbar 999.9 &middot; 0.5 gram hingga 1000 gram</h3>
+      <div class="gallery g-kad">
+        <figure class="g-item"><a href="../assets/galeri/goldbar-1000g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-1000g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 1000 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>1000 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-250g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-250g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 250 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>250 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-100g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-100g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 100 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>100 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-50g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-50g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 50 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>50 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-20g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-20g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 20 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>20 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-10g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-10g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 10 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>10 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-5g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-5g-kad.jpg" width="800" height="800" loading="lazy" alt="Kad Goldbar 5 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>5 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-1g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-1g-kad.jpg" width="800" height="791" loading="lazy" alt="Kad Goldbar 1 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>1 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldbar-05g-kad.jpg" data-zoom><img src="../assets/galeri/goldbar-05g-kad.jpg" width="800" height="791" loading="lazy" alt="Kad Goldbar 0.5 gram emas 999.9, depan dan belakang dengan sijil ketulenan"></a><figcaption>0.5 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+      </div>
+      <h3 style="margin-top:36px">Dinar &amp; Goldcoin 999.9</h3>
+      <div class="gallery g-kad">
+        <figure class="g-item"><a href="../assets/galeri/dinar-1-kad.jpg" data-zoom><img src="../assets/galeri/dinar-1-kad.jpg" width="800" height="800" loading="lazy" alt="Kad 1 Dinar emas 999.9, 4.25 gram"></a><figcaption>1 Dinar · 4.25 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/dinar-half-kad.jpg" data-zoom><img src="../assets/galeri/dinar-half-kad.jpg" width="800" height="800" loading="lazy" alt="Kad 1/2 Dinar emas 999.9, 2.125 gram"></a><figcaption>1/2 Dinar · 2.125 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldcoin-025g-kad.jpg" data-zoom><img src="../assets/galeri/goldcoin-025g-kad.jpg" width="800" height="791" loading="lazy" alt="Kad Goldcoin 0.25 gram emas 999.9"></a><figcaption>Goldcoin 0.25 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/goldcoin-01g-kad.jpg" data-zoom><img src="../assets/galeri/goldcoin-01g-kad.jpg" width="800" height="791" loading="lazy" alt="Kad Goldcoin 0.1 gram emas 999.9"></a><figcaption>Goldcoin 0.1 gram</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+      </div>
+      <h3 style="margin-top:36px">Perhiasan Emas 916</h3>
+      <div class="gallery g-kad">
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-licin.jpg" data-zoom><img src="../assets/galeri/cincin-916-licin.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 reka bentuk licin klasik"></a><figcaption>Cincin 916 · Licin klasik</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-dua-tona.jpg" data-zoom><img src="../assets/galeri/cincin-916-dua-tona.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 dua tona dengan corak berkilau"></a><figcaption>Cincin 916 · Dua tona</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-bunga.jpg" data-zoom><img src="../assets/galeri/cincin-916-bunga.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 reka bentuk bunga dua tona dengan corak berkilau"></a><figcaption>Cincin 916 · Bunga dua tona</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-batu.jpg" data-zoom><img src="../assets/galeri/cincin-916-batu.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 licin dengan sebutir batu"></a><figcaption>Cincin 916 · Batu tunggal</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-rantai.jpg" data-zoom><img src="../assets/galeri/cincin-916-rantai.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 corak rantai bertekstur dua tona"></a><figcaption>Cincin 916 · Rantai bertekstur</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-pintal.jpg" data-zoom><img src="../assets/galeri/cincin-916-pintal.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 corak rantai berpintal dua tona"></a><figcaption>Cincin 916 · Rantai berpintal</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/cincin-916-ukir.jpg" data-zoom><img src="../assets/galeri/cincin-916-ukir.jpg" width="800" height="800" loading="lazy" alt="Cincin emas 916 dengan ukiran bunga"></a><figcaption>Cincin 916 · Ukiran bunga</figcaption><a class="buy" href="#" target="_blank" rel="noopener">Beli Sekarang</a></figure>
+      </div>
+      <div class="card edisi">
+        <a href="../assets/galeri/edisi-2-goldbar.jpg" data-zoom><img src="../assets/galeri/edisi-2-goldbar.jpg" width="720" height="1080" loading="lazy" alt="Goldbar MySmartGold Edisi Ke-2"></a>
+        <div>
+          <span class="tag">Akan datang</span>
+          <h3>Edisi Ke-2</h3>
+          <p>Reka bentuk kad edisi kedua MySmartGold. Tanya saya di WhatsApp untuk maklumat terkini tentang tarikh dan pilihan produk.</p>
+          <a class="btn btn-wa" data-wa href="https://wa.me/60?text=Salam%20Emma%20Aziz%2C%20saya%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20tabungan%20emas%20MySmartGold.">Tanya tentang Edisi Ke-2</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENGESAHAN KETULENAN -->
+  <section id="ketulenan" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Pengesahan ketulenan</span>
+      <h2>Ketulenan membina keyakinan</h2>
+      <p class="lead">Setiap sijil ketulenan (Certificate of Authenticity) pada kad produk MySmartGold ditandatangani oleh Certified Assayer daripada KL Assay Office (M) Sdn. Bhd.</p>
+      <div class="assayer">
+        <figure class="g-item">
+          <a href="../assets/galeri/sijil-assayer.jpg" data-zoom><img src="../assets/galeri/sijil-assayer.jpg" width="800" height="800" loading="lazy" alt="Kad MySmartGold dengan tandatangan Certified Assayer Abdul Shukor Anuar, KL Assay Office, pada sijil ketulenan"></a>
+          <figcaption>Tandatangan Certified Assayer pada sijil ketulenan</figcaption>
+        </figure>
+        <div class="card">
+          <div class="person">
+            <img src="../assets/galeri/abdul-shukor-anuar.jpg" width="500" height="550" loading="lazy" alt="Tuan Abdul Shukor Anuar">
+            <div>
+              <span class="tag">Certified Assayer</span>
+              <h3 style="font-size:1.4rem;margin-bottom:.2em">Tuan Abdul Shukor Anuar</h3>
+              <p style="color:var(--muted);font-weight:600;margin:0">Pengasas, Director &amp; Chief Assayer, KL Assay Office (M) Sdn. Bhd.</p>
+            </div>
+          </div>
+          <p>Berpengalaman lebih 30 tahun dalam industri emas dan logam berharga, khususnya dalam pengujian, penilaian dan pengesahan ketulenan emas (gold assaying), sejak tahun 1993.</p>
+          <p>Beliau mengasaskan KL Assay Office (M) Sdn. Bhd. pada tahun 2002, yang menyediakan perkhidmatan pengujian logam berharga, pensijilan produk, konsultasi dan latihan teknikal kepada penggiat industri.</p>
+          <ul class="clean">
+            <li>Naib Presiden, Malaysia Gold Association (MGA)</li>
+            <li>Pengasas KL Assay Office (M) Sdn. Bhd. (2002)</li>
+            <li>Director &amp; Chief Assayer, KL Assay Office</li>
+            <li>Registered Chemist sejak 2002</li>
+          </ul>
+          <details>
+            <summary>Kepakaran utama &amp; gelaran &ldquo;Gabenor Emas&rdquo;</summary>
+            <ul class="clean">
+              <li>Pengujian dan analisis ketulenan emas serta logam berharga</li>
+              <li>Pengesahan spesifikasi jongkong emas dan dinar</li>
+              <li>Khidmat nasihat teknikal kepada institusi kewangan dan industri</li>
+              <li>Latihan pengenalpastian, penilaian dan pengujian emas untuk pengendali Ar-Rahnu</li>
+              <li>Pendidikan dan kesedaran tentang ketulenan serta keselamatan produk emas</li>
+            </ul>
+            <p style="margin-top:12px">Beliau turut dikenali dalam industri sebagai &ldquo;Gabenor Emas Malaysia&rdquo; kerana peranannya dalam pengesahan ketulenan jongkong emas dan dinar &mdash; tandatangan beliau pada sijil pengesahan menjadi simbol keyakinan terhadap proses pemeriksaan ketulenan.</p>
+            <p style="font-size:.88rem;color:var(--muted)">Gelaran ini ialah julukan dalam industri, bukan jawatan rasmi kerajaan Malaysia.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA MULA -->
+  <section id="cara-mula">
+    <div class="wrap">
+      <span class="eyebrow">Pendaftaran &amp; Simpanan</span>
+      <h2>Cara mula</h2>
+      <div class="grid g3 steps" style="margin-top:24px">
+        <div class="card">
+          <h3>Daftar percuma</h3>
+          <p>Daftar melalui link saya. Pendaftaran untuk pakej <strong>Smart Gold Saving (SGS)</strong> adalah <strong>PERCUMA</strong>.</p>
+          <p style="font-size:.88rem;color:var(--muted)">Pendaftaran percuma terbatal secara automatik jika akaun tidak diaktifkan dalam tempoh 5 minggu.</p>
+        </div>
+        <div class="card">
+          <h3>Pilih pakej</h3>
+          <p>Pilih jumlah simpanan dari <strong>RM50 hingga RM5,000</strong>, sesuai dengan keperluan dan kemampuan kewangan anda.</p>
+        </div>
+        <div class="card">
+          <h3>Bayar &amp; aktifkan akaun</h3>
+          <p>Pembayaran boleh dibuat melalui:</p>
+          <ul class="pay-list">
+            <li>Bank Transfer</li>
+            <li>QR Payment</li>
+          </ul>
+          <p>Akaun akan diaktifkan dalam tempoh <strong>24–48 jam</strong> selepas pihak syarikat mengesahkan pembayaran diterima.</p>
+        </div>
+      </div>
+      <div class="btns"><a class="btn btn-primary" href="#" target="_blank" rel="noopener">Daftar Percuma di link pendaftaran</a></div>
+    </div>
+  </section>
+
+  <!-- AGIHAN -->
+  <section class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Struktur agihan pembayaran</span>
+      <h2>Ke mana wang simpanan anda pergi?</h2>
+      <div class="grid g3" style="margin-top:24px">
+        <div class="card">
+          <div class="stat">42.5<small>%</small></div>
+          <h3 style="margin-top:10px">Gold Wallet</h3>
+          <p>Dikreditkan sebagai simpanan emas fizikal 999.9 &amp; 916. Anda bebas membuat penebusan (redeem) sendiri mengikut pilihan design, berat dan produk emas yang tersedia.</p>
+        </div>
+        <div class="card">
+          <div class="stat">42.5<small>%</small></div>
+          <h3 style="margin-top:10px">Cash Wallet</h3>
+          <p>Dikreditkan ke dalam Cash Wallet untuk penebusan atau pengeluaran tunai.</p>
+        </div>
+        <div class="card">
+          <div class="stat">15<small>%</small></div>
+          <h3 style="margin-top:10px">Caj perkhidmatan</h3>
+          <p>Diperuntukkan untuk pengendalian dan penyelenggaraan sistem.</p>
+        </div>
+      </div>
+      <p class="note"><strong>Tempoh penebusan:</strong> Penebusan dan pengeluaran tidak dibenarkan dalam 30 hari pertama untuk memastikan pertumbuhan simpanan dan kestabilan kewangan.</p>
+    </div>
+  </section>
+
+  <!-- AFFILIATE -->
+  <section id="affiliate">
+    <div class="wrap">
+      <span class="eyebrow">Peluang affiliate</span>
+      <h2>Struktur bonus affiliate</h2>
+      <p class="lead">Selain menyimpan emas, anda boleh berkongsi MySmartGold dan menerima bonus daripada simpanan dalam rangkaian anda.</p>
+      <div class="grid g2" style="margin-top:24px;align-items:start">
+        <div class="card">
+          <h3>Pengiraan bonus simpanan</h3>
+          <table>
+            <thead><tr><th>Level</th><th>Bonus</th></tr></thead>
+            <tbody>
+              <tr><td>Level 1 (Direct Sponsor)<br><small style="color:var(--muted)">Jika guna helper: 7% Penaja + 3% Helper</small></td><td>10%</td></tr>
+              <tr><td>Level 2</td><td>2%</td></tr>
+              <tr><td>Level 3</td><td>1%</td></tr>
+              <tr><td>Level 4</td><td>0.5%</td></tr>
+              <tr><td>Level 5</td><td>0.5%</td></tr>
+              <tr><td>Level 6</td><td>0.3%</td></tr>
+              <tr><td>Level 7</td><td>0.3%</td></tr>
+              <tr><td>Level 8</td><td>0.2%</td></tr>
+              <tr><td>Level 9</td><td>0.1%</td></tr>
+              <tr><td>Level 10</td><td>0.1%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <span class="tag">Contoh</span>
+            <h3>Simpanan RM1,000 tanpa helper</h3>
+            <p>Level 1 menerima <strong>RM100</strong> sebagai bonus.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Contoh</span>
+            <h3>Simpanan RM1,000 dengan helper</h3>
+            <p>Bonus dibahagikan: <strong>RM70</strong> untuk penaja dan <strong>RM30</strong> untuk helper.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Contoh</span>
+            <h3>Bonus downline</h3>
+            <p>Apabila downline pada Level 2 membuat simpanan RM1,000, anda menerima <strong>RM20</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BONUS PEMBELIAN -->
+  <section class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Bonus pembelian fizikal 999.9 &amp; 916</span>
+      <h2>Bonus pembelian &amp; jualan</h2>
+      <div class="grid g3" style="margin-top:24px">
+        <div class="card">
+          <h3>Cashback pembelian sendiri</h3>
+          <p>Ahli yang membeli produk sendiri mendapat cashback <strong>0.7%</strong> daripada jumlah pembelian.</p>
+          <p style="font-size:.9rem;color:var(--muted)">Contoh: Goldbar 999.9 RM2,500 × 0.7% = RM17.50 → harga sebenar RM2,482.50. Cashback dikreditkan ke Bonus Wallet.</p>
+        </div>
+        <div class="card">
+          <h3>Pembelian rangkaian</h3>
+          <p>Bonus daripada pembelian produk fizikal oleh ahli dalam rangkaian anda, sehingga 7 level:</p>
+          <p><strong>Level 1:</strong> 0.4% · <strong>Level 2–3:</strong> 0.2% · <strong>Level 4–7:</strong> 0.05%</p>
+          <p style="font-size:.9rem;color:var(--muted)">Jumlah keseluruhan bonus pembelian fizikal ialah 1.65% daripada nilai pembelian.</p>
+        </div>
+        <div class="card">
+          <h3>Jualan melalui link referral</h3>
+          <p>Bonus <strong>2%</strong> daripada pembelian pelanggan luar yang dibuat melalui link promosi anda, dimasukkan ke Bonus Wallet secara automatik selepas transaksi berjaya.</p>
+          <p style="font-size:.9rem;color:var(--muted)">Contoh: pembelian RM1,000 → RM20; pembelian RM10,000 → RM200.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:18px">
+        <h3>Royalti prestasi syarikat</h3>
+        <p>Royalti ditetapkan antara <strong>0.1% hingga 1.5%</strong> setiap bulan berdasarkan prestasi keseluruhan syarikat. Dibayar lima kali sebulan pada hari 5, 10, 15, 20 dan 25. Layak untuk ahli dengan simpanan minimum RM50 dan akaun aktif.</p>
+        <p class="note" style="margin:0"><strong>Ada jualan → ada royalti. Tiada jualan → tiada royalti.</strong> Royalti tidak dijamin dan bergantung kepada hasil jualan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENEBUSAN -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Penebusan &amp; komisen</span>
+      <h2>Penebusan emas &amp; pengeluaran komisen</h2>
+      <div class="grid g3" style="margin-top:24px">
+        <div class="card">
+          <h3>Penebusan / redeem</h3>
+          <p>Untuk penebusan atau pembelian produk fizikal 999.9 atau 916 di Shop, proses pembuatan mengambil masa <strong>3–5 minggu hari bekerja</strong> sebelum produk diposkan.</p>
+        </div>
+        <div class="card">
+          <h3>Nombor tracking pos</h3>
+          <p>Nombor tracking dipaparkan dalam sistem pembelian atau penebusan anda selepas produk diposkan atau dihantar.</p>
+        </div>
+        <div class="card">
+          <h3>Pengeluaran komisen</h3>
+          <ul class="clean" style="font-size:.95rem">
+            <li>Hari bekerja sahaja (Isnin–Jumaat), tidak termasuk cuti umum</li>
+            <li>Minimum RM10.00</li>
+            <li>Maksimum RM1,000.00 sehari</li>
+            <li>Caj transaksi 3%</li>
+            <li>Proses pembayaran 3–5 hari bekerja</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KUIZ -->
+  <section id="kuiz" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">Uji kefahaman anda</span>
+      <h2>Kuiz MySmartGold</h2>
+      <p class="lead">15 soalan ringkas tentang akaun simpanan emas dan program affiliate. Pilih jawapan untuk lihat sama ada anda betul.</p>
+      <div class="quiz card" id="quiz" aria-live="polite">
+        <noscript><p>Kuiz ini memerlukan JavaScript.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">Soalan lazim</span>
+      <h2>Soalan Lazim (FAQ)</h2>
+      <p class="lead">Jawapan ringkas tentang simpanan emas dan program affiliate MySmartGold.</p>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>Berapakah modal permulaan untuk membuka akaun simpanan emas?</summary>
+          <p>Anda boleh mula membuka akaun simpanan emas dengan modal permulaan serendah <strong>RM50</strong> sahaja.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Adakah terdapat yuran tahunan atau caj pembaharuan keahlian?</summary>
+          <p>Tiada. Keahlian adalah <strong>seumur hidup</strong>, tanpa yuran pendaftaran tahunan atau syarat memperbaharui akaun secara berkala.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Bagaimana program affiliate beroperasi dan berapakah kadar komisennya?</summary>
+          <p>Program affiliate menawarkan struktur ganjaran sehingga <strong>10 peringkat (level)</strong>. Untuk tajaan terus di Level 1, anda menerima <strong>komisen 10%</strong> daripada jumlah simpanan ahli yang anda taja. Contohnya, simpanan RM100 memberi komisen RM10.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Berapakah caj servis dan caj perbankan yang dikenakan?</summary>
+          <p>Caj servis ialah <strong>15%</strong> daripada setiap simpanan, untuk pengendalian dan penyelenggaraan sistem. Bagi caj perbankan, syarikat menanggung 5% daripada keseluruhan 8%, jadi caj bersih yang dikenakan hanya <strong>3%</strong>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Apakah had minimum dan maksimum pengeluaran bonus?</summary>
+          <p>Bonus komisen boleh dikeluarkan serendah <strong>RM10</strong> hingga maksimum <strong>RM1,000 sehari</strong>, pada hari bekerja.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Apakah falsafah simpanan yang ditekankan?</summary>
+          <p>Strategi simpanan konsep <strong>&ldquo;kura-kura&rdquo;</strong> (slow, steady &amp; safe): perlahan tetapi konsisten, selamat dan berisiko rendah untuk kestabilan kewangan jangka panjang.</p>
+        </details>
+      </div>
+      <p class="faq-more">Ada soalan lain? <a data-wa href="https://wa.me/60?text=Salam%20Emma%20Aziz%2C%20saya%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20tabungan%20emas%20MySmartGold.">Tanya di WhatsApp</a></p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap">
+      <h2>Sedia mula simpan emas?</h2>
+      <p class="lead">Daftar percuma melalui link saya, atau WhatsApp saya dulu jika ada soalan. Saya bantu dari pendaftaran hingga akaun aktif.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#" target="_blank" rel="noopener">Daftar Percuma Sekarang</a>
+        <a class="btn btn-wa" data-wa href="https://wa.me/60?text=Salam%20Emma%20Aziz%2C%20saya%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20tabungan%20emas%20MySmartGold.">WhatsApp Saya</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Laman ini diselenggara oleh Emma Aziz, Chief Master Dealer MySmartGold.</p>
+    <p>MySmartGold · Lesen Perniagaan: TR0256528-D · <a href="#" target="_blank" rel="noopener">link pendaftaran</a></p>
+    <p>Semua bonus, komisen dan royalti bergantung kepada simpanan, jualan dan aktiviti sebenar. Tiada pendapatan dijamin.</p>
+  </div>
+</footer>
+
+<a class="fab" data-wa href="https://wa.me/60?text=Salam%20Emma%20Aziz%2C%20saya%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20tabungan%20emas%20MySmartGold." aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+
+<dialog class="lightbox" id="lightbox"><button type="button" aria-label="Tutup">&times;</button><img alt=""></dialog>
+<audio id="voice" src="../assets/lagu.mp3" preload="auto" autoplay playsinline></audio>
+<button class="audio-btn" id="voiceBtn" type="button" aria-label="Main atau henti lagu">
+  <span class="ic">
+    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </span>
+  <span id="voiceLabel">Main lagu</span>
+</button>
+
+<script>
+  // Nombor WhatsApp wakil (format antarabangsa, tanpa + atau sengkang)
+  const WA_NUMBER = '60';
+  const WA_TEXT = 'Salam Emma Aziz, saya berminat nak tahu lebih lanjut tentang tabungan emas MySmartGold.';
+
+  const waUrl = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT);
+  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = waUrl; });
+
+  // Lagu latar: cuba main automatik. Jika pelayar sekat (biasa di telefon),
+  // ia akan bermula pada sentuhan/klik pertama pelawat di mana-mana pada halaman.
+  (function () {
+    var audio = document.getElementById('voice');
+    var btn = document.getElementById('voiceBtn');
+    var label = document.getElementById('voiceLabel');
+    var userStopped = false;
+    var unlockEvents = ['pointerdown', 'touchend', 'keydown', 'click'];
+
+    function sync() {
+      var on = !audio.paused && !audio.ended;
+      btn.classList.toggle('playing', on);
+      label.textContent = on ? 'Henti lagu' : (audio.ended ? 'Main semula' : 'Main lagu');
+    }
+    function tryPlay() {
+      var p = audio.play();
+      if (p && p.catch) p.catch(function () { sync(); });
+    }
+    function stopListening() {
+      unlockEvents.forEach(function (t) { document.removeEventListener(t, unlock, true); });
+    }
+    function unlock(e) {
+      if (userStopped || btn.contains(e.target)) return; // butang urus sendiri
+      if (!audio.paused || audio.ended) { stopListening(); return; }
+      var p = audio.play();
+      if (p && p.then) p.then(stopListening).catch(function () {}); else stopListening();
+    }
+
+    ['play', 'pause', 'ended'].forEach(function (t) { audio.addEventListener(t, sync); });
+    btn.addEventListener('click', function () {
+      if (audio.paused) { userStopped = false; if (audio.ended) audio.currentTime = 0; tryPlay(); }
+      else { userStopped = true; audio.pause(); stopListening(); }
+    });
+    unlockEvents.forEach(function (t) { document.addEventListener(t, unlock, true); });
+    tryPlay();
+  })();
+
+  // Galeri: tekan gambar untuk besarkan
+  (function () {
+    var box = document.getElementById('lightbox');
+    if (!box || !box.showModal) return; // pelayar lama: buka gambar seperti link biasa
+    var img = box.querySelector('img');
+    document.querySelectorAll('[data-zoom]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        img.src = a.getAttribute('href');
+        img.alt = (a.querySelector('img') || {}).alt || '';
+        box.showModal();
+      });
+    });
+    box.addEventListener('click', function () { box.close(); });
+  })();
+
+  // Kuiz interaktif
+  (function () {
+    var Q = [{"q": "Berapakah modal permulaan minimum untuk membuka akaun simpanan emas MySmartGold?", "o": ["RM10", "RM50", "RM100", "RM500"], "a": 1, "e": "Akaun simpanan emas boleh dimulakan dengan serendah RM50 sahaja."}, {"q": "Apakah syarat tempoh keahlian dan yuran pembaharuan akaun?", "o": ["Perlu diperbaharui setiap tahun dengan yuran khas", "Perlu diperbaharui setiap 6 tahun", "Keahlian seumur hidup, tanpa yuran tahunan atau caj pembaharuan", "Dikenakan yuran bulanan"], "a": 2, "e": "Keahlian adalah seumur hidup. Tiada yuran tahunan dan tiada caj pembaharuan."}, {"q": "Berapakah kadar komisen untuk penaja bagi tajaan terus di Level 1?", "o": ["5%", "8%", "10%", "15%"], "a": 2, "e": "Level 1 menerima 10%. Contoh: simpanan RM100 memberi komisen RM10."}, {"q": "Program affiliate MySmartGold memberi ganjaran sehingga berapa level?", "o": ["2 level", "5 level", "10 level", "15 level"], "a": 2, "e": "Struktur bonus simpanan disusun sehingga 10 level."}, {"q": "Berapakah caj perkhidmatan yang dikenakan daripada setiap simpanan?", "o": ["15%", "25%", "35%", "45%"], "a": 0, "e": "15% untuk pengendalian dan penyelenggaraan sistem. Bakinya 42.5% ke Gold Wallet dan 42.5% ke Cash Wallet."}, {"q": "Berapakah had minimum dan maksimum pengeluaran bonus sehari?", "o": ["Minimum RM5, maksimum RM500", "Minimum RM10, maksimum RM1,000", "Minimum RM50, maksimum RM2,000", "Minimum RM100, maksimum RM5,000"], "a": 1, "e": "Pengeluaran boleh dibuat serendah RM10 hingga RM1,000 sehari, pada hari bekerja."}, {"q": "Apakah konsep simpanan yang ditekankan untuk mengurus risiko dengan selamat?", "o": ["Konsep Arnab (laju & berisiko tinggi)", "Konsep Kura-kura (perlahan, konsisten & selamat)", "Konsep Harimau (dagangan agresif)", "Konsep Elang (spekulasi jangka pendek)"], "a": 1, "e": "Seperti kura-kura: bergerak perlahan tetapi konsisten, selamat dan stabil untuk jangka panjang."}, {"q": "Berapa lamakah tempoh pendaftaran percuma Smart Gold Saving (SGS) akan terbatal secara automatik jika akaun tidak diaktifkan?", "o": ["2 minggu", "3 minggu", "5 minggu", "30 hari"], "a": 2, "e": "Pendaftaran percuma SGS terbatal secara automatik jika akaun tidak diaktifkan dalam tempoh 5 minggu."}, {"q": "Bagaimana agihan pembayaran disusun dalam struktur MySmartGold?", "o": ["45% Gold Wallet, 45% Cash Wallet, 10% caj perkhidmatan", "40% Gold Wallet, 40% Cash Wallet, 20% caj perkhidmatan", "42.5% Gold Wallet, 42.5% Cash Wallet, 15% caj perkhidmatan", "50% Gold Wallet, 35% Cash Wallet, 15% caj perkhidmatan"], "a": 2, "e": "Setiap simpanan diagihkan 42.5% ke Gold Wallet, 42.5% ke Cash Wallet dan 15% caj perkhidmatan."}, {"q": "Berapakah bonus simpanan Level 1 (Direct Sponsor) jika menggunakan helper?", "o": ["10% kepada penaja sahaja", "5% penaja dan 5% helper", "7% penaja dan 3% helper", "8% penaja dan 2% helper"], "a": 2, "e": "Bonus Level 1 ialah 10%. Jika guna helper, ia dibahagikan 7% kepada penaja dan 3% kepada helper."}, {"q": "Berapakah kadar cashback pembelian produk fizikal 999.9 & 916 untuk pembelian sendiri, dan ke mana ia dikreditkan?", "o": ["0.5% ke Cash Wallet", "0.7% ke Bonus Wallet", "2% ke Gold Wallet", "1.5% ke Bonus Wallet"], "a": 1, "e": "Pembelian sendiri mendapat cashback 0.7%, dikreditkan ke Bonus Wallet."}, {"q": "Pada tarikh bilakah pembayaran royalti/dividen syarikat dibuat setiap bulan?", "o": ["1, 7, 14, 21, 28 haribulan", "5, 10, 15, 20, 25 haribulan", "3, 10, 17, 24, 30 haribulan", "5, 15, 25 haribulan sahaja"], "a": 1, "e": "Royalti dibayar lima kali sebulan pada 5, 10, 15, 20 dan 25 haribulan."}, {"q": "Apakah syarat pengeluaran komisen yang betul mengikut panduan?", "o": ["Minimum RM50, maksimum RM5,000 sehari, caj 5%", "Minimum RM10, maksimum RM1,000 sehari, caj 3%, tempoh 3–5 hari bekerja", "Minimum RM20, maksimum RM2,000 sehari, caj 2%, termasuk hujung minggu", "Minimum RM10, maksimum RM500 sehari, caj 3%, tempoh 24–48 jam"], "a": 1, "e": "Pengeluaran komisen: minimum RM10, maksimum RM1,000 sehari, caj 3%, diproses dalam 3–5 hari bekerja (Isnin–Jumaat)."}, {"q": "Seorang ahli membeli gold bar 999.9 berharga RM2,500 untuk kegunaan sendiri. Berapakah cashback yang diterima dan ke mana ia dikreditkan?", "o": ["RM17.50 ke Bonus Wallet", "RM17.50 ke Cash Wallet", "RM50.00 ke Gold Wallet", "RM12.50 ke Bonus Wallet"], "a": 0, "e": "RM2,500 × 0.7% = RM17.50, dikreditkan ke Bonus Wallet."}, {"q": "Akaun seorang ahli baru aktif selama 20 hari dan beliau mahu menebus emas fizikal 999.9 atau 916. Bolehkah penebusan dibuat?", "o": ["Boleh, melalui QR Payment", "Boleh, dengan caj tambahan 15%", "Tidak boleh, kerana penebusan dan pengeluaran tidak dibenarkan dalam tempoh 30 hari pertama", "Tidak boleh, kerana emas 916 tidak boleh ditebus"], "a": 2, "e": "Penebusan dan pengeluaran tidak dibenarkan dalam 30 hari pertama akaun aktif."}];
+    var REG = '#';
+    var box = document.getElementById('quiz');
+    if (!box) return;
+    var i = 0, score = 0, picks = [];
+    var L = 'ABCD';
+    function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+    function waLink() { var a = document.querySelector('[data-wa]'); return a ? a.href : '#'; }
+
+    function render() {
+      var q = Q[i];
+      box.innerHTML =
+        '<div class="quiz-top"><span>Soalan ' + (i + 1) + ' / ' + Q.length + '</span><span>Markah: ' + score + '</span></div>' +
+        '<div class="quiz-bar"><i style="width:' + (i / Q.length * 100) + '%"></i></div>' +
+        '<h3>' + esc(q.q) + '</h3>' +
+        '<div class="quiz-opts">' + q.o.map(function (o, k) {
+          return '<button type="button" class="quiz-opt" data-k="' + k + '"><b>' + L[k] + '</b><span>' + esc(o) + '</span></button>';
+        }).join('') + '</div>' +
+        '<div id="quizFb"></div><div class="quiz-nav" id="quizNav"></div>';
+      box.querySelectorAll('.quiz-opt').forEach(function (b) { b.addEventListener('click', pick); });
+    }
+
+    function pick(e) {
+      var k = +e.currentTarget.getAttribute('data-k');
+      var q = Q[i], right = k === q.a;
+      picks[i] = k;
+      if (right) score++;
+      box.querySelectorAll('.quiz-opt').forEach(function (b) {
+        var bk = +b.getAttribute('data-k');
+        b.disabled = true;
+        if (bk === q.a) b.classList.add('ok');
+        else if (bk === k) b.classList.add('bad');
+      });
+      document.getElementById('quizFb').innerHTML =
+        '<p class="quiz-fb ' + (right ? 'ok' : 'bad') + '"><strong>' + (right ? 'Betul! ' : 'Kurang tepat. Jawapan: ' + L[q.a] + '. ') +
+        '</strong>' + esc(q.e) + '</p>';
+      var last = i === Q.length - 1;
+      var nav = document.getElementById('quizNav');
+      nav.innerHTML = '<button type="button" class="btn btn-primary">' + (last ? 'Lihat Keputusan' : 'Soalan Seterusnya') + '</button>';
+      var next = nav.querySelector('button');
+      next.addEventListener('click', function () { i++; if (i < Q.length) render(); else end(); });
+      next.focus({ preventScroll: true });
+    }
+
+    function end() {
+      var pct = score / Q.length;
+      var msg = pct === 1 ? 'Hebat! Anda dah faham asas MySmartGold.'
+        : pct >= 0.6 ? 'Bagus! Sikit lagi untuk markah penuh.'
+        : 'Tak apa, semak semula maklumat di atas dan cuba lagi.';
+      box.innerHTML =
+        '<div class="quiz-end">' +
+          '<div class="quiz-top" style="justify-content:center"><span>Keputusan anda</span></div>' +
+          '<div class="quiz-score">' + score + ' / ' + Q.length + '</div>' +
+          '<p>' + msg + '</p>' +
+          '<div class="btns">' +
+            '<a class="btn btn-primary" href="' + REG + '" target="_blank" rel="noopener">Daftar Percuma Sekarang</a>' +
+            '<a class="btn btn-wa" href="' + waLink() + '">Tanya di WhatsApp</a>' +
+            '<button type="button" class="btn btn-ghost" id="quizAgain" style="background:none;cursor:pointer;font-family:inherit">Cuba Lagi</button>' +
+          '</div>' +
+          '<ol class="quiz-review">' + Q.map(function (q, n) {
+            var ok = picks[n] === q.a;
+            return '<li>' + (ok ? '✅ ' : '❌ ') + esc(q.q) + ' <strong>' + L[q.a] + ') ' + esc(q.o[q.a]) + '</strong></li>';
+          }).join('') + '</ol>' +
+        '</div>';
+      document.getElementById('quizAgain').addEventListener('click', function () { i = 0; score = 0; picks = []; render(); });
+    }
+
+    render();
+  })();
+</script>
+</body>
+</html>
