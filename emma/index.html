@@ -228,6 +228,12 @@
   @media (max-width:720px){.rep-wide .rep-links small{margin:0 0 10px}}
   .hero::before{-webkit-mask-image:radial-gradient(circle closest-side,#000 60%,transparent);mask-image:radial-gradient(circle closest-side,#000 60%,transparent);background-size:auto 100%;background-position:center}
   @media (max-width:720px){.hero::before{background-size:auto 62%;background-position:center 6%;-webkit-mask-image:radial-gradient(circle at 50% 22%,#000 30%,transparent 62%);mask-image:radial-gradient(circle at 50% 22%,#000 30%,transparent 62%)}}
+  .hero-grid.has-poster{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;max-width:1080px;text-align:left}
+  .has-poster .chev,.has-poster .btns{justify-content:flex-start}
+  .has-poster .lead{margin-left:0;margin-right:0}
+  .hero-poster{margin:0}
+  .hero-poster img{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 40px rgba(124,58,237,.35)}
+  @media (max-width:720px){.hero-grid.has-poster{grid-template-columns:1fr;gap:28px;text-align:center}.has-poster .chev,.has-poster .btns{justify-content:center}.has-poster .lead{margin-left:auto;margin-right:auto}.hero-poster{max-width:340px;margin:0 auto}}
   .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 80% 55% at 50% 105%,rgba(124,58,237,.45),transparent 70%)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapakah modal permulaan untuk membuka akaun simpanan emas?", "acceptedAnswer": {"@type": "Answer", "text": "Anda boleh mula membuka akaun simpanan emas dengan modal permulaan serendah RM50 sahaja."}}, {"@type": "Question", "name": "Adakah terdapat yuran tahunan atau caj pembaharuan keahlian?", "acceptedAnswer": {"@type": "Answer", "text": "Tiada. Keahlian adalah seumur hidup, tanpa yuran pendaftaran tahunan atau syarat memperbaharui akaun secara berkala."}}, {"@type": "Question", "name": "Bagaimana program affiliate beroperasi dan berapakah kadar komisennya?", "acceptedAnswer": {"@type": "Answer", "text": "Program affiliate menawarkan struktur ganjaran sehingga 10 peringkat (level). Untuk tajaan terus di Level 1, anda menerima komisen 10% daripada jumlah simpanan ahli yang anda taja. Contohnya, simpanan RM100 memberi komisen RM10."}}, {"@type": "Question", "name": "Berapakah caj servis dan caj perbankan yang dikenakan?", "acceptedAnswer": {"@type": "Answer", "text": "Caj servis ialah 15% daripada setiap simpanan, untuk pengendalian dan penyelenggaraan sistem. Bagi caj perbankan, syarikat menanggung 5% daripada keseluruhan 8%, jadi caj bersih yang dikenakan hanya 3%."}}, {"@type": "Question", "name": "Apakah had minimum dan maksimum pengeluaran bonus?", "acceptedAnswer": {"@type": "Answer", "text": "Bonus komisen boleh dikeluarkan serendah RM10 hingga maksimum RM1,000 sehari, pada hari bekerja."}}, {"@type": "Question", "name": "Apakah falsafah simpanan yang ditekankan?", "acceptedAnswer": {"@type": "Answer", "text": "Strategi simpanan konsep “kura-kura” (slow, steady & safe): perlahan tetapi konsisten, selamat dan berisiko rendah untuk kestabilan kewangan jangka panjang."}}]}</script>
@@ -247,7 +253,7 @@
 <main>
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap hero-grid">
+    <div class="wrap hero-grid has-poster">
       <div class="hero-copy">
         <div class="chev" aria-hidden="true"><i></i><i></i><i></i></div>
         <span class="eyebrow">MySmartGold · Platform emas 100% dalam talian</span>
@@ -258,6 +264,7 @@
           <a class="btn btn-ghost" href="#pengenalan">Ketahui Lebih Lanjut</a>
         </div>
       </div>
+      <figure class="hero-poster"><a href="../assets/agen/emma-poster.jpg" data-zoom><img src="../assets/agen/emma-poster.jpg" width="720" height="900" alt="Poster Emma Aziz, Chief Master Dealer MySmartGold" fetchpriority="high"></a></figure>
     </div>
     <div class="wrap">
       <aside class="rep rep-wide">

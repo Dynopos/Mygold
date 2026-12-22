@@ -82,6 +82,20 @@ def build(agent, src):
                       "  @media (max-width:720px){.hero::before{background-size:auto 62%;background-position:center 6%;"
                       "-webkit-mask-image:radial-gradient(circle at 50% 22%,#000 30%,transparent 62%);mask-image:radial-gradient(circle at 50% 22%,#000 30%,transparent 62%)}}\n</style>", 1)
 
+    # Poster agen dalam hero (pilihan): dua lajur di desktop, poster di bawah teks di telefon
+    if agent.get("hero_poster"):
+        old = '<a class="btn btn-ghost" href="#pengenalan">Ketahui Lebih Lanjut</a>\n        </div>\n      </div>\n'
+        assert old in s, "hero berubah"
+        s = s.replace(old, old + ('      <figure class="hero-poster"><a href="%s" data-zoom><img src="%s" width="720" height="900" '
+                                  'alt="Poster %s, %s" fetchpriority="high"></a></figure>\n') % (agent["hero_poster"], agent["hero_poster"], name, role), 1)
+        s = s.replace("</style>", "  .hero-grid.has-poster{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;max-width:1080px;text-align:left}\n"
+                      "  .has-poster .chev,.has-poster .btns{justify-content:flex-start}\n  .has-poster .lead{margin-left:0;margin-right:0}\n"
+                      "  .hero-poster{margin:0}\n"
+                      "  .hero-poster img{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 40px rgba(124,58,237,.35)}\n"
+                      "  @media (max-width:720px){.hero-grid.has-poster{grid-template-columns:1fr;gap:28px;text-align:center}"
+                      ".has-poster .chev,.has-poster .btns{justify-content:center}.has-poster .lead{margin-left:auto;margin-right:auto}.hero-poster{max-width:340px;margin:0 auto}}\n</style>", 1)
+        s = s.replace('<div class="wrap hero-grid">', '<div class="wrap hero-grid has-poster">', 1)
+
     # Laluan aset (folder agen satu tingkat di bawah)
     s = s.replace('"assets/', '"../assets/').replace("url(\"assets/", "url(\"../assets/")
 
