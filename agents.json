@@ -4,9 +4,11 @@
     "name": "Emma Aziz",
     "role": "Chief Master Dealer MySmartGold",
     "initials": "EA",
-    "photo": "",
-    "wa": "",
-    "ref": "",
+    "photo": "assets/agen/emma.jpg",
+    "hero": "assets/agen/emma-hero.jpg",
+    "wa": "60148177258",
+    "ref": "https://www.mysmartgold.biz/Omara",
+    "ref2": "https://www.mysmartgold.biz/Mae",
     "theme": "purple"
   }
 ]

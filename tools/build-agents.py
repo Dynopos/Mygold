@@ -41,8 +41,26 @@ def build(agent, src):
     s = s.replace(MASTER["role"], role).replace(MASTER["name"], name)
     s = s.replace(urllib.parse.quote(MASTER["name"]), urllib.parse.quote(name))
 
+    # Link referral kedua (pilihan): dua butang dalam kad wakil
+    ref2 = agent.get("ref2") or ""
+    if ref and ref2:
+        show = lambda u: u.replace("https://", "").replace("www.", "")
+        old = ('<a class="btn btn-primary" href="%s" target="_blank" rel="noopener">Daftar Melalui Link Saya</a>\n'
+               '        <small>%s</small>') % (MASTER["ref"], MASTER["ref"].replace("https://", ""))
+        assert old in s, "kad wakil berubah"
+        new = ('<div class="rep-links">\n'
+               '          <a class="btn btn-primary" href="%s" target="_blank" rel="noopener">Daftar Melalui Link 1</a>\n'
+               '          <small>%s</small>\n'
+               '          <a class="btn btn-primary" href="%s" target="_blank" rel="noopener">Daftar Melalui Link 2</a>\n'
+               '          <small>%s</small>\n'
+               '        </div>') % (ref, show(ref), ref2, show(ref2))
+        s = s.replace(old, new)
+        s = s.replace("</style>", "  .rep-wide .rep-links{grid-column:3;grid-row:1/3;display:grid;gap:4px;text-align:center}\n"
+                      "  .rep-wide .rep-links small{grid-column:auto;margin:0 0 8px}\n"
+                      "  @media (max-width:720px){.rep-wide .rep-links small{margin:0 0 10px}}\n</style>", 1)
+
     # Link referral (paparan & pautan)
-    ref_show = ref.replace("https://", "") if ref else "link pendaftaran"
+    ref_show = ref.replace("https://", "").replace("www.", "") if ref else "link pendaftaran"
     s = s.replace(MASTER["ref"], ref or "#")
     s = s.replace(MASTER["ref"].replace("https://", ""), ref_show)
 
@@ -55,6 +73,14 @@ def build(agent, src):
     else:
         s = re.sub(r'<img class="avatar" src="%s"[^>]*>' % re.escape(MASTER["photo"]),
                    '<div class="avatar" role="img" aria-label="%s">%s</div>' % (name, agent["initials"]), s)
+
+    # Gambar latar hero (pilihan), dipudarkan di tepi supaya tiada bucu petak
+    if agent.get("hero"):
+        s = s.replace("assets/hero-logo.jpg", agent["hero"])
+        s = s.replace("</style>", "  .hero::before{-webkit-mask-image:radial-gradient(circle closest-side,#000 60%,transparent);"
+                      "mask-image:radial-gradient(circle closest-side,#000 60%,transparent);background-size:auto 100%;background-position:center}\n"
+                      "  @media (max-width:720px){.hero::before{background-size:auto 62%;background-position:center 6%;"
+                      "-webkit-mask-image:radial-gradient(circle at 50% 22%,#000 30%,transparent 62%);mask-image:radial-gradient(circle at 50% 22%,#000 30%,transparent 62%)}}\n</style>", 1)
 
     # Laluan aset (folder agen satu tingkat di bawah)
     s = s.replace('"assets/', '"../assets/').replace("url(\"assets/", "url(\"../assets/")
