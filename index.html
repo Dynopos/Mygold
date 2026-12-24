@@ -133,6 +133,18 @@
   .lightbox img{display:block;max-width:100%;max-height:88vh;width:auto;height:auto;border-radius:10px;margin:0 auto}
   .lightbox button{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.5rem;cursor:pointer}
   @media (max-width:820px){.assayer{grid-template-columns:1fr}.assayer .card{order:-1}.person{grid-template-columns:110px 1fr}.person img{width:110px;height:121px}.g-poster{grid-template-columns:repeat(2,1fr)}.g-kad{grid-template-columns:repeat(2,1fr)}.edisi{grid-template-columns:1fr}.edisi img{max-width:320px;margin:0 auto}}
+  /* ucapan gabenor emas */
+  .speech-sec{background:#0d0b14;color:#e9e4f2}
+  .speech-sec h2{color:#fff}
+  .speech-sec .eyebrow{color:var(--gold)}
+  .speech-sec .lead{color:#cfc8dc}
+  .speech-video{max-width:900px;margin:28px auto 0;border-radius:18px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.5);background:#000;aspect-ratio:16/9}
+  .speech-video video{display:block;width:100%;height:100%}
+  .speech{max-width:760px;margin:36px auto 0;font-size:1.05rem;line-height:1.75}
+  .speech p{margin:0 0 1.1em}
+  .speech-pull{font-family:Lexend,sans-serif;font-weight:700;font-size:clamp(1.3rem,3.6vw,1.7rem);line-height:1.35;color:var(--gold);text-align:center;margin-bottom:1.2em!important}
+  .speech-quote{margin:1.4em 0;padding:18px 22px;border-left:4px solid var(--gold);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0;font-family:Lexend,sans-serif;font-weight:700;font-size:1.3rem;color:#fff}
+  .speech-sign{font-weight:700;color:var(--gold);text-align:right}
   .founder-sec{background:linear-gradient(135deg,#071c3e,var(--navy) 55%,var(--navy-2));color:#e6ecf7}
   .founder-sec h2{color:#fff;margin-bottom:.15em}
   .founder-sec .eyebrow{color:var(--gold)}
@@ -296,6 +308,32 @@
           <p>&ldquo;Saya mulakan dengan satu impian &ndash; ubah kehidupan orang ramai melalui simpanan emas &amp; platform yang berstruktur. Hari ini, impian itu sedang menjadi realiti.&rdquo;</p>
           <cite>&mdash; Boss Zamm</cite>
         </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- UCAPAN GABENOR EMAS -->
+  <section id="ucapan" class="speech-sec">
+    <div class="wrap">
+      <span class="eyebrow">Gala Dinner &amp; Awards Night 2026 · 26 Jun 2026</span>
+      <h2>Ucapan Gabenor Emas</h2>
+      <p class="lead">Pesanan di Gala Dinner &amp; Awards Night MySmartGold 2026: bina bersama, berkongsi rezeki, sampai ke anak cucu.</p>
+      <div class="speech-video">
+        <video controls playsinline preload="none" poster="assets/video/gala-dinner-2026.jpg" width="1280" height="720">
+          <source src="assets/video/gala-dinner-2026.mp4" type="video/mp4">
+          Pelayar anda tidak menyokong video. <a href="assets/video/gala-dinner-2026.mp4">Muat turun video</a>.
+        </video>
+      </div>
+      <div class="speech">
+        <p class="speech-pull">&ldquo;Tanpa akar, kita takkan dapat merasa Musang King.&rdquo;</p>
+        <p>Kita perlukan akar. Kita perlukan akar untuk memegang batang pokok, untuk menghasilkan ranting-ranting, untuk menghasilkan daun-daun, untuk menghasilkan putik bunga, untuk menghasilkan buahnya. Tanpa akar, kita takkan dapat merasa Musang King.</p>
+        <p>Itu yang saya nampak. Mana-mana platform, kejayaannya bergantung kepada kamu semua. Saya berharap benda ni berpanjangan. Binalah <em>empire</em> ni sebaik mungkin. Tanpa iri hati. Tanpa bersaing. Bekerjasama, membina di tapak yang sama. Berkongsi rezeki. Itu objektif kita.</p>
+        <p>Masyarakat kita, kita panggil apa? Gotong-royong! Bersaudara. Bermasyarakat, bermuafakat. Itu objektif kita, untuk meletakkan satu kejayaan pada masa depan.</p>
+        <p>Agak kerugian jika saya dapati MySmartGold separuh jalan. Saya pun tak panjang umur. Jadi biarlah ia sampai ke anak cucu. Itu harapan saya.</p>
+        <p>Saya tidak memilih kasih. Bagi saya, saya sentiasa menyokong siapa-siapa yang memerlukan. InsyaAllah, saya doakan semua para hadirin berkongsi rezeki. InsyaAllah.</p>
+        <blockquote class="speech-quote">&ldquo;Jangan tamak dengan emas.&rdquo;</blockquote>
+        <p>InsyaAllah. Sekian, terima kasih.</p>
+        <p class="speech-sign">&mdash; Gabenor Emas</p>
       </div>
     </div>
   </section>
@@ -723,7 +761,7 @@
       unlockEvents.forEach(function (t) { document.removeEventListener(t, unlock, true); });
     }
     function unlock(e) {
-      if (userStopped || btn.contains(e.target)) return; // butang urus sendiri
+      if (userStopped || btn.contains(e.target) || (e.target.closest && e.target.closest('video'))) return; // butang/video urus sendiri
       if (!audio.paused || audio.ended) { stopListening(); return; }
       var p = audio.play();
       if (p && p.then) p.then(stopListening).catch(function () {}); else stopListening();
@@ -736,6 +774,10 @@
     });
     unlockEvents.forEach(function (t) { document.addEventListener(t, unlock, true); });
     tryPlay();
+    // Bila video dimainkan, hentikan lagu latar supaya suara ucapan jelas
+    document.querySelectorAll('video').forEach(function (v) {
+      v.addEventListener('play', function () { stopListening(); if (!audio.paused) audio.pause(); });
+    });
   })();
 
   // Galeri: tekan gambar untuk besarkan
