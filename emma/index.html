@@ -146,7 +146,7 @@
   .speech-quote{margin:1.4em 0;padding:18px 22px;border-left:4px solid var(--gold);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0;font-family:Lexend,sans-serif;font-weight:700;font-size:1.3rem;color:#fff}
   .speech-sign{font-weight:700;color:var(--gold);text-align:right}
   /* poster promosi & komuniti */
-  .g-promo{grid-template-columns:repeat(3,1fr)}
+  .g-promo{grid-template-columns:repeat(4,1fr)}
   .act-grid{display:grid;grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;gap:18px;margin-top:24px}
   .act-baju{grid-template-columns:repeat(2,minmax(0,360px))}
   .act-wide{grid-column:1/-1}
@@ -157,6 +157,14 @@
   .act-item video{aspect-ratio:9/16;height:auto}
   .act-item figcaption{font-size:.9rem;font-weight:600;color:var(--navy);text-align:center;margin-top:8px}
   @media (max-width:720px){.g-promo{grid-template-columns:repeat(2,1fr)}.act-grid,.act-baju{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+  .act-hero{max-width:900px;margin:24px auto 0}
+  .act-meta{color:var(--muted);font-weight:600;margin:-.3em 0 0}
+  .tile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin-top:16px}
+  .tile-grid .act-item a{aspect-ratio:3/4}
+  .tile-grid .act-item img{height:100%;object-fit:cover}
+  .vid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:16px}
+  .vid-grid .act-item video{object-fit:contain}
+  @media (max-width:720px){.tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vid-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
   .founder-sec{background:linear-gradient(135deg,#1e0636,var(--navy) 55%,var(--navy-2));color:#efe6fa}
   .founder-sec h2{color:#fff;margin-bottom:.15em}
   .founder-sec .eyebrow{color:var(--gold)}
@@ -372,22 +380,32 @@
     <div class="wrap">
       <span class="eyebrow">Komuniti MySmartGold</span>
       <h2>Aktiviti &amp; Komuniti</h2>
-      <p class="lead">Bersama warga MySmartGold di majlis, pameran dan program. Tekan gambar untuk lihat lebih besar.</p>
-      <div class="act-grid">
-        <figure class="act-item act-wide">
-          <a href="../assets/komuniti/gala-dinner-2026.jpg" data-zoom><img src="../assets/komuniti/gala-dinner-2026.jpg" width="1040" height="332" loading="lazy" alt="Warga MySmartGold di Gala Dinner &amp; Awards Night 2026"></a>
-          <figcaption>Gala Dinner &amp; Awards Night 2026</figcaption>
-        </figure>
-        <figure class="act-item">
-          <video controls playsinline preload="none" poster="../assets/komuniti/pameran-2026.jpg" width="576" height="1024">
-            <source src="../assets/komuniti/pameran-2026.mp4" type="video/mp4">
-          </video>
-          <figcaption>Pameran MySmartGold</figcaption>
-        </figure>
-        <figure class="act-item">
-          <a href="../assets/komuniti/pameran-taklimat.jpg" data-zoom><img src="../assets/komuniti/pameran-taklimat.jpg" width="616" height="1280" loading="lazy" alt="Taklimat produk MySmartGold kepada pengunjung pameran"></a>
-          <figcaption>Taklimat produk kepada pengunjung</figcaption>
-        </figure>
+      <p class="lead">Bersama warga MySmartGold di majlis, pameran dan program. Tekan gambar untuk lihat lebih besar, atau tekan play untuk tonton video.</p>
+      <figure class="act-item act-hero">
+        <a href="../assets/komuniti/gala-dinner-2026.jpg" data-zoom><img src="../assets/komuniti/gala-dinner-2026.jpg" width="1040" height="332" loading="lazy" alt="Warga MySmartGold di Gala Dinner &amp; Awards Night 2026"></a>
+        <figcaption>Gala Dinner &amp; Awards Night 2026</figcaption>
+      </figure>
+      <h3 style="margin-top:40px">Gala Dinner &amp; Awards Night 2026</h3>
+      <p class="act-meta">26 Jun 2026 &middot; Mercure Living Putrajaya</p>
+      <div class="tile-grid">
+          <figure class="act-item"><a href="../assets/komuniti/gala-anugerah.jpg" data-zoom><img src="../assets/komuniti/gala-anugerah.jpg" width="608" height="1080" loading="lazy" alt="Anugerah Personal Sales Achievement"></a><figcaption>Anugerah Personal Sales Achievement</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/gala-pentas-1.jpg" data-zoom><img src="../assets/komuniti/gala-pentas-1.jpg" width="608" height="1080" loading="lazy" alt="Bergambar di pentas Gala Dinner"></a><figcaption>Bergambar di pentas Gala Dinner</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/gala-pentas-2.jpg" data-zoom><img src="../assets/komuniti/gala-pentas-2.jpg" width="608" height="1080" loading="lazy" alt="Malam meraikan kejayaan"></a><figcaption>Malam meraikan kejayaan</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/gala-berempat.jpg" data-zoom><img src="../assets/komuniti/gala-berempat.jpg" width="608" height="1080" loading="lazy" alt="Kenangan malam gala"></a><figcaption>Kenangan malam gala</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/gala-bertiga.jpg" data-zoom><img src="../assets/komuniti/gala-bertiga.jpg" width="1080" height="608" loading="lazy" alt="Bersama rakan seperjuangan"></a><figcaption>Bersama rakan seperjuangan</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/gala-ketibaan-1.jpg" data-zoom><img src="../assets/komuniti/gala-ketibaan-1.jpg" width="608" height="1080" loading="lazy" alt="Ketibaan di Mercure Living Putrajaya"></a><figcaption>Ketibaan di Mercure Living Putrajaya</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/gala-ketibaan-2.jpg" data-zoom><img src="../assets/komuniti/gala-ketibaan-2.jpg" width="1080" height="608" loading="lazy" alt="Sedia untuk malam gala"></a><figcaption>Sedia untuk malam gala</figcaption></figure>
+          <figure class="act-item"><a href="../assets/komuniti/pameran-taklimat.jpg" data-zoom><img src="../assets/komuniti/pameran-taklimat.jpg" width="616" height="1280" loading="lazy" alt="Taklimat produk MySmartGold kepada pengunjung pameran"></a><figcaption>Taklimat produk di pameran</figcaption></figure>
+          <figure class="act-item"><a href="../assets/agen/emma-emmagold.jpg" data-zoom><img src="../assets/agen/emma-emmagold.jpg" width="900" height="900" loading="lazy" alt="Emmagold, Emma Aziz bersama produk emas MySmartGold"></a><figcaption>Emmagold</figcaption></figure>
+      </div>
+      <h3 style="margin-top:40px">Video</h3>
+      <div class="vid-grid">
+          <figure class="act-item"><video controls playsinline preload="none" poster="../assets/agen/emma-video.jpg" width="464" height="832"><source src="../assets/agen/emma-video.mp4" type="video/mp4"></video><figcaption>Kenali Emmagold: ajar simpan emas cara moden</figcaption></figure>
+          <figure class="act-item"><video controls playsinline preload="none" poster="../assets/komuniti/anugerah-2026.jpg" width="478" height="850"><source src="../assets/komuniti/anugerah-2026.mp4" type="video/mp4"></video><figcaption>Majlis anugerah, Gala Dinner 2026</figcaption></figure>
+          <figure class="act-item"><video controls playsinline preload="none" poster="../assets/komuniti/gala-sorotan.jpg" width="362" height="640"><source src="../assets/komuniti/gala-sorotan.mp4" type="video/mp4"></video><figcaption>Sorotan Gala Dinner 2026</figcaption></figure>
+          <figure class="act-item"><video controls playsinline preload="none" poster="../assets/komuniti/sorotan-mysmartgold.jpg" width="452" height="642"><source src="../assets/komuniti/sorotan-mysmartgold.mp4" type="video/mp4"></video><figcaption>Simpan emas &amp; jana pendapatan bersama MySmartGold</figcaption></figure>
+          <figure class="act-item"><video controls playsinline preload="none" poster="../assets/komuniti/seminar-kota-bharu.jpg" width="480" height="848"><source src="../assets/komuniti/seminar-kota-bharu.mp4" type="video/mp4"></video><figcaption>Seminar Transformasi Emas RM50, Kota Bharu (2 Ogos 2025)</figcaption></figure>
+          <figure class="act-item"><video controls playsinline preload="none" poster="../assets/komuniti/pameran-2026.jpg" width="576" height="1024"><source src="../assets/komuniti/pameran-2026.mp4" type="video/mp4"></video><figcaption>Pameran MySmartGold</figcaption></figure>
       </div>
       <h3 style="margin-top:40px">Baju Rasmi MySmartGold Global</h3>
       <div class="act-grid act-baju">
@@ -471,6 +489,7 @@
         <figure class="g-item"><a href="../assets/galeri/poster-jangan-tunggu-kaya.jpg" data-zoom><img src="../assets/galeri/poster-jangan-tunggu-kaya.jpg" width="720" height="1080" loading="lazy" alt="Jangan tunggu kaya baru nak mula"></a><figcaption>Jangan tunggu kaya baru nak mula</figcaption><a class="buy" href="https://www.mysmartgold.biz/Omara" target="_blank" rel="noopener">Daftar Sekarang</a></figure>
         <figure class="g-item"><a href="../assets/galeri/poster-tabungan-pertama.jpg" data-zoom><img src="../assets/galeri/poster-tabungan-pertama.jpg" width="762" height="1080" loading="lazy" alt="Mulakan tabungan pertama anda"></a><figcaption>Mulakan tabungan pertama anda</figcaption><a class="buy" href="https://www.mysmartgold.biz/Omara" target="_blank" rel="noopener">Daftar Sekarang</a></figure>
         <figure class="g-item"><a href="../assets/galeri/poster-100-atas-talian.jpg" data-zoom><img src="../assets/galeri/poster-100-atas-talian.jpg" width="720" height="1080" loading="lazy" alt="Tabungan emas 100% atas talian"></a><figcaption>Tabungan emas 100% atas talian</figcaption><a class="buy" href="https://www.mysmartgold.biz/Omara" target="_blank" rel="noopener">Daftar Sekarang</a></figure>
+        <figure class="g-item"><a href="../assets/galeri/poster-rm50.jpg" data-zoom><img src="../assets/galeri/poster-rm50.jpg" width="607" height="1080" loading="lazy" alt="Mula simpan emas serendah RM50"></a><figcaption>Mula simpan emas serendah RM50</figcaption><a class="buy" href="https://www.mysmartgold.biz/Omara" target="_blank" rel="noopener">Daftar Sekarang</a></figure>
       </div>
       <h3 style="margin-top:36px">Goldbar 999.9 &middot; 0.5 gram hingga 1000 gram</h3>
       <div class="gallery g-kad">

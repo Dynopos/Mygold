@@ -10,6 +10,10 @@
     "ref": "https://www.mysmartgold.biz/Omara",
     "ref2": "https://www.mysmartgold.biz/Mae",
     "theme": "purple",
-    "hero_poster": "assets/agen/emma-poster.jpg"
+    "hero_poster": "assets/agen/emma-poster.jpg",
+    "extra": {
+      "<!-- AGEN:FOTO -->": "agents/emma-foto.html",
+      "<!-- AGEN:VIDEO -->": "agents/emma-video.html"
+    }
   }
 ]

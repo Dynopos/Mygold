@@ -96,6 +96,11 @@ def build(agent, src):
                       ".has-poster .chev,.has-poster .btns{justify-content:center}.has-poster .lead{margin-left:auto;margin-right:auto}.hero-poster{max-width:340px;margin:0 auto}}\n</style>", 1)
         s = s.replace('<div class="wrap hero-grid">', '<div class="wrap hero-grid has-poster">', 1)
 
+    # Kandungan khas agen sahaja (fail HTML kecil dimasukkan di penanda dalam index.html)
+    for marker, path in (agent.get("extra") or {}).items():
+        assert marker in s, ("penanda tiada", marker)
+        s = s.replace(marker, open(os.path.join(ROOT, path), encoding="utf-8").read().rstrip("\n").strip(), 1)
+
     # Laluan aset (folder agen satu tingkat di bawah)
     s = s.replace('"assets/', '"../assets/').replace("url(\"assets/", "url(\"../assets/")
 
