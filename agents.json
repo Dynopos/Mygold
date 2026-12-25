@@ -12,7 +12,6 @@
     "theme": "purple",
     "hero_poster": "assets/agen/emma-poster.jpg",
     "extra": {
-      "<!-- AGEN:FOTO -->": "agents/emma-foto.html",
       "<!-- AGEN:VIDEO -->": "agents/emma-video.html"
     }
   }
